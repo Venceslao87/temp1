@@ -5,7 +5,7 @@ int[] array = new int[1000_000_000];
 // Input data in array
 for (int i = 0; i < array.Length; i++)
 {
-    array[i] = i +1;
+    array[i] = i + 1;
    
 }
 // Test by Foreach
